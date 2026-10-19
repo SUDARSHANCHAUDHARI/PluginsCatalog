@@ -1,6 +1,6 @@
 # Plugins Catalog
 
-Private umbrella catalog for the **6** repositories in the SudarshanTechLabs **Plugins** category.
+Private umbrella catalog for the **7** repositories in the SudarshanTechLabs **Plugins** category.
 
 ## Repositories
 
@@ -12,6 +12,7 @@ Private umbrella catalog for the **6** repositories in the SudarshanTechLabs **P
 | [PrivacyPilot](https://github.com/SUDARSHANCHAUDHARI/PrivacyPilot) | Claude Code plugin — auto-generate Play Store-compliant privacy policies and deploy to GitHub Pages for Android apps | HTML | Public |
 | [RepoMem](https://github.com/SUDARSHANCHAUDHARI/RepoMem) | Persistent memory for AI coding agents — SQLite + FTS5, zero dependencies, zero API keys | Python | Public |
 | [ScrollMyWorld](https://github.com/SUDARSHANCHAUDHARI/ScrollMyWorld) | Codex and Claude skill for building validated scroll-driven cinematic worlds. | Python | Private |
+| [WarmProof](https://github.com/SUDARSHANCHAUDHARI/WarmProof) | Keeps Claude Code's one-hour prompt cache warm while you step away, and proves whether it held. | TypeScript | Public |
 
 ## Catalog policy
 
