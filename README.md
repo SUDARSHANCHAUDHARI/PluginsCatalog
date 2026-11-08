@@ -14,6 +14,20 @@ Private umbrella catalog for the **7** repositories in the SudarshanTechLabs **P
 | [ScrollMyWorld](https://github.com/SUDARSHANCHAUDHARI/ScrollMyWorld) | Codex and Claude skill for building validated scroll-driven cinematic worlds. | Python | Private |
 | [WarmProof](https://github.com/SUDARSHANCHAUDHARI/WarmProof) | Keeps Claude Code's one-hour prompt cache warm while you step away, and proves whether it held. | TypeScript | Public |
 
+## Install from this catalog
+
+`.claude-plugin/marketplace.json` lists the five repositories that are Claude Code plugins
+(DroidForge, KotlinSense, PlayCraft, PrivacyPilot, WarmProof). RepoMem and ScrollMyWorld have no
+plugin manifest and are not listed. Each plugin installs from its own repository.
+
+```text
+/plugin marketplace add SUDARSHANCHAUDHARI/PluginsCatalog
+/plugin install playcraft@sudarshantechlabs
+```
+
+This repository is private, so adding it by name needs GitHub access to it; a local clone works too
+(`/plugin marketplace add /path/to/PluginsCatalog`).
+
 ## Catalog policy
 
 - Child repositories remain independent and keep their own source, issues, releases, and documentation.

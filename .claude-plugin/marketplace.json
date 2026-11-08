@@ -1,0 +1,51 @@
+{
+  "name": "sudarshantechlabs",
+  "metadata": {
+    "description": "Every SudarshanTechLabs Claude Code plugin in one marketplace. Each plugin installs from its own repository."
+  },
+  "owner": {
+    "name": "SUDARSHANCHAUDHARI"
+  },
+  "plugins": [
+    {
+      "name": "droidforge",
+      "description": "Automate every repetitive Android dev task — keystore creation, signing config, version bumping, Gradle version catalog management, new app scaffolding, and release checklists.",
+      "source": { "source": "github", "repo": "SUDARSHANCHAUDHARI/DroidForge" },
+      "category": "android",
+      "homepage": "https://github.com/SUDARSHANCHAUDHARI/DroidForge",
+      "license": "MIT"
+    },
+    {
+      "name": "kotlinsense",
+      "description": "Kotlin language server for Claude Code. Automatic type-error diagnostics, missing import detection, and code navigation for Android and Kotlin projects.",
+      "source": { "source": "github", "repo": "SUDARSHANCHAUDHARI/KotlinSense" },
+      "category": "android",
+      "homepage": "https://github.com/SUDARSHANCHAUDHARI/KotlinSense",
+      "license": "MIT"
+    },
+    {
+      "name": "playcraft",
+      "description": "Automate every Google Play Store publishing task — store listings, ASO, release notes, policy declarations, and screenshot copy.",
+      "source": { "source": "github", "repo": "SUDARSHANCHAUDHARI/PlayCraft" },
+      "category": "android",
+      "homepage": "https://github.com/SUDARSHANCHAUDHARI/PlayCraft",
+      "license": "MIT"
+    },
+    {
+      "name": "privacypilot",
+      "description": "Automatically generate Play Store-compliant privacy policies from AndroidManifest.xml and Gradle dependencies. Deploys to GitHub Pages.",
+      "source": { "source": "github", "repo": "SUDARSHANCHAUDHARI/PrivacyPilot" },
+      "category": "android",
+      "homepage": "https://github.com/SUDARSHANCHAUDHARI/PrivacyPilot",
+      "license": "MIT"
+    },
+    {
+      "name": "warmproof",
+      "description": "Keeps Claude Code's one-hour prompt cache warm when you ask, and proves whether it held.",
+      "source": { "source": "github", "repo": "SUDARSHANCHAUDHARI/WarmProof" },
+      "category": "productivity",
+      "homepage": "https://github.com/SUDARSHANCHAUDHARI/WarmProof",
+      "license": "MIT"
+    }
+  ]
+}
