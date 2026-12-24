@@ -40,6 +40,14 @@
       "license": "MIT"
     },
     {
+      "name": "tokentrim",
+      "description": "Measure where a Claude Code session's tokens go before the first prompt, and prove each cut with an A/B count from the transcripts.",
+      "source": { "source": "github", "repo": "SUDARSHANCHAUDHARI/TokenTrim" },
+      "category": "productivity",
+      "homepage": "https://github.com/SUDARSHANCHAUDHARI/TokenTrim",
+      "license": "MIT"
+    },
+    {
       "name": "warmproof",
       "description": "Keeps Claude Code's one-hour prompt cache warm when you ask, and proves whether it held.",
       "source": { "source": "github", "repo": "SUDARSHANCHAUDHARI/WarmProof" },
