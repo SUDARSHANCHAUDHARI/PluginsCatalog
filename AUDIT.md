@@ -2,7 +2,7 @@
 
 Audit date: 2026-08-10
 
-> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 6 repositories; README.md now lists 7 (WarmProof was added on 2026-10-19), so the figures below are out of date.
+> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 6 repositories; README.md now lists 8 (WarmProof was added on 2026-10-19; TokenTrim on 2026-12-24), so the figures below are out of date.
 
 ## Summary
 
