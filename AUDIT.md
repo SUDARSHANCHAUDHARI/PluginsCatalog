@@ -1,36 +1,28 @@
 # Plugins Category Audit
 
-Audit date: 2026-08-10
-
-> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 6 repositories; README.md now lists 8 (WarmProof was added on 2026-10-19; TokenTrim on 2026-12-24), so the figures below are out of date.
+Audit date: 2026-12-25
 
 ## Summary
 
-- Repositories: 6
+- Repositories: 8
 - Private: 1
-- Public: 5
+- Public: 7
 - Archived: 0
-- Root README present: 6/6
-- Local repositories with uncommitted changes: 5/6
+- Root README present: 8/8
+- Local repositories with uncommitted changes: 0/8
 
 ## Primary languages
 
 | Language | Repositories |
 |---|---:|
-| Python | 2 |
-| Unknown | 2 |
+| Python | 5 |
 | HTML | 1 |
 | Shell | 1 |
+| TypeScript | 1 |
 
 ## Local worktrees requiring care
 
-These repositories had local changes during inventory. The catalog process did not edit, stage, commit, stash, or discard them:
-
-- DroidForge (2 status entries)
-- KotlinSense (2 status entries)
-- PlayCraft (2 status entries)
-- PrivacyPilot (2 status entries)
-- RepoMem (1 status entries)
+None. All 8 child repository worktrees were clean during inventory.
 
 ## Missing root README files
 
