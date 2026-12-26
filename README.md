@@ -1,6 +1,6 @@
 # Plugins Catalog
 
-Private umbrella catalog for the **8** repositories in the SudarshanTechLabs **Plugins** category.
+Catalog of the **8** repositories in the SudarshanTechLabs **Plugins** category.
 
 ## Repositories
 
@@ -26,8 +26,7 @@ plugin manifest and are not listed. Each plugin installs from its own repository
 /plugin install playcraft@sudarshantechlabs
 ```
 
-This repository is private, so adding it by name needs GitHub access to it; a local clone works too
-(`/plugin marketplace add /path/to/PluginsCatalog`).
+A local clone works too (`/plugin marketplace add /path/to/PluginsCatalog`).
 
 ## Catalog policy
 
