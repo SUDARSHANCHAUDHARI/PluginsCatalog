@@ -2,15 +2,16 @@
 
 Audit date: 2026-12-25
 
-Visibility updated: 2026-12-26
+Visibility updated: 2026-12-27, when TestProof was added. The worktree figures are from the audit date and do not
+include it.
 
 ## Summary
 
-- Repositories: 8
-- Private: 0
+- Repositories: 9
+- Private: 1
 - Public: 8
 - Archived: 0
-- Root README present: 8/8
+- Root README present: 9/9
 - Local repositories with uncommitted changes: 0/8
 
 ## Primary languages
@@ -19,6 +20,7 @@ Visibility updated: 2026-12-26
 |---|---:|
 | Python | 5 |
 | HTML | 1 |
+| JavaScript | 1 |
 | Shell | 1 |
 | TypeScript | 1 |
 
