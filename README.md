@@ -18,10 +18,10 @@ Catalog of the **9** repositories in the SudarshanTechLabs **Plugins** category.
 
 ## Install from this catalog
 
-`.claude-plugin/marketplace.json` lists the seven repositories that are Claude Code plugins
-(DroidForge, KotlinSense, PlayCraft, PrivacyPilot, TestProof, TokenTrim, WarmProof). RepoMem and ScrollMyWorld have
-no plugin manifest and are not listed. Each plugin installs from its own repository. TestProof is private for now, so
-it installs only for accounts with access to it.
+`.claude-plugin/marketplace.json` lists the eight repositories that are Claude Code plugins
+(DroidForge, KotlinSense, PlayCraft, PrivacyPilot, ScrollMyWorld, TestProof, TokenTrim, WarmProof). RepoMem has no
+plugin manifest and is not listed. Each plugin installs from its own repository. TestProof is private for now, so it
+installs only for accounts with access to it.
 
 ```text
 /plugin marketplace add SUDARSHANCHAUDHARI/PluginsCatalog

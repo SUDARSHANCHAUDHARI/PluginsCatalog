@@ -40,6 +40,14 @@
       "license": "MIT"
     },
     {
+      "name": "scroll-my-world",
+      "description": "Build immersive scroll-scrubbed cinematic worlds with frame-locked generated video and a portable web runtime.",
+      "source": { "source": "git-subdir", "url": "https://github.com/SUDARSHANCHAUDHARI/ScrollMyWorld.git", "path": "scroll-my-world" },
+      "category": "design",
+      "homepage": "https://github.com/SUDARSHANCHAUDHARI/ScrollMyWorld",
+      "license": "MIT"
+    },
+    {
       "name": "testproof",
       "description": "Build, migrate, triage and review Playwright and Jest test suites, and prove that the tests catch real bugs. Private for now: needs access to the repository.",
       "source": { "source": "github", "repo": "SUDARSHANCHAUDHARI/TestProof" },
