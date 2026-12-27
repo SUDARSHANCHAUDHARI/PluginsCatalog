@@ -49,7 +49,7 @@
     },
     {
       "name": "testproof",
-      "description": "Build, migrate, triage and review Playwright and Jest test suites, and prove that the tests catch real bugs. Private for now: needs access to the repository.",
+      "description": "Build, migrate, triage and review Playwright and Jest test suites, and prove that the tests catch real bugs.",
       "source": { "source": "github", "repo": "SUDARSHANCHAUDHARI/TestProof" },
       "category": "testing",
       "homepage": "https://github.com/SUDARSHANCHAUDHARI/TestProof",
