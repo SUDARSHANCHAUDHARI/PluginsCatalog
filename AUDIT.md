@@ -2,14 +2,14 @@
 
 Audit date: 2026-12-25
 
-Visibility updated: 2026-12-27, when TestProof was added. The worktree figures are from the audit date and do not
+Visibility updated: 2026-12-27, when TestProof became public. The worktree figures are from the audit date and do not
 include it.
 
 ## Summary
 
 - Repositories: 9
-- Private: 1
-- Public: 8
+- Private: 0
+- Public: 9
 - Archived: 0
 - Root README present: 9/9
 - Local repositories with uncommitted changes: 0/8

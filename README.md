@@ -12,7 +12,7 @@ Catalog of the **9** repositories in the SudarshanTechLabs **Plugins** category.
 | [PrivacyPilot](https://github.com/SUDARSHANCHAUDHARI/PrivacyPilot) | Claude Code plugin — auto-generate Play Store-compliant privacy policies and deploy to GitHub Pages for Android apps | HTML | Public |
 | [RepoMem](https://github.com/SUDARSHANCHAUDHARI/RepoMem) | Persistent memory for AI coding agents — SQLite + FTS5, zero dependencies, zero API keys | Python | Public |
 | [ScrollMyWorld](https://github.com/SUDARSHANCHAUDHARI/ScrollMyWorld) | Codex and Claude skill for building validated scroll-driven cinematic worlds. | Python | Public |
-| [TestProof](https://github.com/SUDARSHANCHAUDHARI/TestProof) | Claude Code plugin that builds Playwright and Jest suites and proves the tests catch real bugs. | JavaScript | Private |
+| [TestProof](https://github.com/SUDARSHANCHAUDHARI/TestProof) | Claude Code plugin that builds Playwright and Jest suites and proves the tests catch real bugs. | JavaScript | Public |
 | [TokenTrim](https://github.com/SUDARSHANCHAUDHARI/TokenTrim) | Measure where a Claude Code session's tokens go before the first prompt, and prove each cut with an A/B count from the transcripts. | Python | Public |
 | [WarmProof](https://github.com/SUDARSHANCHAUDHARI/WarmProof) | Keeps Claude Code's one-hour prompt cache warm while you step away, and proves whether it held. | TypeScript | Public |
 
@@ -20,8 +20,7 @@ Catalog of the **9** repositories in the SudarshanTechLabs **Plugins** category.
 
 `.claude-plugin/marketplace.json` lists the eight repositories that are Claude Code plugins
 (DroidForge, KotlinSense, PlayCraft, PrivacyPilot, ScrollMyWorld, TestProof, TokenTrim, WarmProof). RepoMem has no
-plugin manifest and is not listed. Each plugin installs from its own repository. TestProof is private for now, so it
-installs only for accounts with access to it.
+plugin manifest and is not listed. Each plugin installs from its own repository.
 
 ```text
 /plugin marketplace add SUDARSHANCHAUDHARI/PluginsCatalog
